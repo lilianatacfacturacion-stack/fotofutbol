@@ -320,30 +320,6 @@
       "referenceTreatment": "Estadio oscuro con humo blanco, focos y fuego ambiental detrás del jugador recortado."
     },
     {
-      "id": "anime-player-poster",
-      "name": "Estilo anime",
-      "reference": 7,
-      "available": false,
-      "photoCount": {
-        "min": 1,
-        "max": 1
-      },
-      "photoSlots": [
-        {
-          "id": "hero",
-          "label": "Foto del jugador",
-          "required": true
-        }
-      ],
-      "textFields": [
-        "playerName",
-        "number",
-        "team"
-      ],
-      "unavailableReason": "La referencia convierte al jugador en dibujo. Para mantener intacta su imagen, no se ofrece esa transformación; el fondo artístico sí puede generarse sin alterar al jugador.",
-      "referenceTreatment": "El estilo cambia al jugador y por eso se deja fuera; el fondo anime podría añadirse sin alterar la foto."
-    },
-    {
       "id": "club-triple-exposure",
       "name": "Póster de club con tres planos",
       "reference": 8,
