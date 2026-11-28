@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Montaje Fútbol</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,900;1,900&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:ital,wght@0,400;0,700;0,900;1,900&family=Barlow:wght@400;600&family=Bebas+Neue&family=Dancing+Script:wght@400;600;700&family=Lobster&family=Oswald:wght@400;500;600;700&family=Russo+One&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--gold:#F5C518;--red:#CC2200;--dark:#0a0a0a;--mid:#161616;--card:#1a1a1a;--border:#252525;--muted:#666}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -2891,7 +2891,7 @@ function templateZoomChanged(v){var p=montagePhotos[montageSelectedPhoto];if(!p)
 function templateTextSelectChanged(key){montageSelectedText=key;var size=montageTextSizes[key]||templateDefaultTextSize(key);document.getElementById('template-text-size').value=size;document.getElementById('template-text-size-value').textContent=String(size);templateSyncTextStyle();}
 function templateSyncTextStyle(){if(!montageSelectedText)return;var color=montageTextColors[montageSelectedText]||(montageSelectedText==='number'||montageSelectedText==='team'?'#d4af37':montageSelectedText==='signatureText'?'#d83b35':'#fffdf8');document.getElementById('template-text-color').value=color;document.getElementById('template-text-font').value=montageTextFonts[montageSelectedText]||(montageSelectedText==='number'?'Anton':montageSelectedText==='signatureText'?'Dancing Script':'Barlow Condensed');}
 function templateTextColorChanged(value){if(!montageSelectedText)return;montageTextColors[montageSelectedText]=value;templateRender();}
-function templateTextFontChanged(value){if(!montageSelectedText)return;montageTextFonts[montageSelectedText]=value;templateRender();}
+function templateTextFontChanged(value){if(!montageSelectedText)return;montageTextFonts[montageSelectedText]=value;var render=function(){templateRender();};if(document.fonts&&document.fonts.load){var weight=montageSelectedText===templatePrimaryTextKey()?900:800,size=montageTextSizes[montageSelectedText]||templateDefaultTextSize(montageSelectedText);document.fonts.load(weight+" "+size+"px \""+value+"\"").then(render).catch(render);}else render();}
 function templateTextSizeChanged(v){if(!montageSelectedText)return;montageTextSizes[montageSelectedText]=Number(v);document.getElementById('template-text-size-value').textContent=v;templateRender();}
 function templateTogglePlaceText(){montagePlaceTextMode=!montagePlaceTextMode;var cv=document.getElementById('template-canvas'),b=document.getElementById('template-place-text');cv.classList.toggle('placing-text',montagePlaceTextMode);b.textContent=montagePlaceTextMode?'HAZ CLIC O TOCA EL LUGAR DEL TEXTO':'＋ COLOCAR TEXTO EN LA VISTA PREVIA';if(montagePlaceTextMode)document.getElementById('template-status').textContent='El siguiente toque en la vista previa colocará: '+(montageTextLabels[montageSelectedText]||'texto');}
 function templateGenerate(){
