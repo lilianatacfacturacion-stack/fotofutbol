@@ -2936,7 +2936,7 @@ function templateRender(){
      ctx.save();var halo=ctx.createRadialGradient(540,900,50,540,900,650);halo.addColorStop(0,'rgba(30,187,205,.16)');halo.addColorStop(.6,'rgba(13,73,103,.08)');halo.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=halo;ctx.fillRect(0,250,W,1320);ctx.globalAlpha=1;ctx.fillStyle='rgba(9,22,37,.72)';ctx.fillRect(0,0,W,240);ctx.restore();
   }
   if(id==='club-triple-exposure'){ctx.fillStyle='rgba(20,10,25,.44)';ctx.fillRect(0,0,W,H);}
-  var shade=ctx.createLinearGradient(0,H-470,0,H);shade.addColorStop(0,'rgba(2,7,12,0)');shade.addColorStop(1,'rgba(2,7,12,.88)');ctx.fillStyle=shade;ctx.fillRect(0,H-500,W,500);
+  var shade=ctx.createLinearGradient(0,H-470,0,H);shade.addColorStop(0,'rgba(2,7,12,0)');shade.addColorStop(1,id==='astur-pista-azul'?'rgba(2,7,12,.6)':'rgba(2,7,12,.88)');ctx.fillStyle=shade;ctx.fillRect(0,H-500,W,500);
   montagePhotos.forEach(function(p,i){var spec=montageTemplate.photoSlots[i]||{},highlight=spec.requiresTransparentCutout||(i===0&&templateUsesFullBleed(id));if(p&&p.img&&highlight&&(p.cutoutImg||templateHasTransparency(p.img)))templateDrawCutout(ctx,p,templateCutoutRect(id,montagePhotos.length,i));});
   montageTextBoxes={};ctx.textBaseline='middle';ctx.textAlign='center';
   var order=montageTemplate.textFields.slice().sort(function(a,b){return (a==='number'?-1:0)-(b==='number'?-1:0);});
