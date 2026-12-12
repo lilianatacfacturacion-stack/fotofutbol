@@ -757,6 +757,80 @@
       },
       "backgroundAsset": "backgrounds/la-pixarra-nocturna.png",
       "referenceTreatment": "Fondo nocturno de La Pixarra: cubierta, montañas y césped reconocibles, focos azules/violetas, nombre LA PIXARRA editable y jugador recortado."
+    },
+    {
+      "id": "astur-pista-azul",
+      "name": "ASTUR C.F. · PISTA AZUL",
+      "reference": 13,
+      "photoCount": {
+        "min": 1,
+        "max": 1
+      },
+      "photoSlots": [
+        {
+          "id": "hero",
+          "label": "Foto del jugador",
+          "required": true,
+          "crop": "free",
+          "position": "draggable",
+          "scale": "adjustable"
+        }
+      ],
+      "textFields": [
+        "playerName",
+        "number",
+        "headline"
+      ],
+      "layers": [
+        "stadium-photo",
+        "hero-photo",
+        "text"
+      ],
+      "effects": {
+        "allowed": [
+          "soft-environmental-light"
+        ],
+        "generative": false
+      },
+      "backgroundAsset": "backgrounds/astur-pista-azul.png",
+      "referenceTreatment": "Pista azul con escudo y nombre del Astur; jugador recortado en primer plano."
+    },
+    {
+      "id": "astur-pista-rojo-azul",
+      "name": "ASTUR C.F. · ROJO Y AZUL",
+      "reference": 13,
+      "photoCount": {
+        "min": 1,
+        "max": 1
+      },
+      "photoSlots": [
+        {
+          "id": "hero",
+          "label": "Foto del jugador",
+          "required": true,
+          "crop": "free",
+          "position": "draggable",
+          "scale": "adjustable"
+        }
+      ],
+      "textFields": [
+        "playerName",
+        "number",
+        "headline"
+      ],
+      "layers": [
+        "stadium-photo",
+        "hero-photo",
+        "text"
+      ],
+      "effects": {
+        "allowed": [
+          "soft-environmental-light"
+        ],
+        "generative": false
+      },
+      "backgroundAsset": "backgrounds/astur-pista-rojo-azul.png",
+      "referenceTreatment": "Pista roja y azul con escudo y nombre del Astur; jugador recortado en primer plano."
     }
   ]
 }
